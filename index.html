@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PORTAFOLIO FOTOGRÁFICO | PRESENTACIÓN EDITORIAL</title>
+  <meta name="description"
+    content="Presentación personal y collage fotográfico de alta gama visual. Dirección artística, composición y mirada editorial inspirada en el ecosistema estético vanguardista.">
+
+  <!-- Open Graph Básico para Compartir en Redes -->
+  <meta property="og:title" content="Portafolio Fotográfico | Presentación Editorial">
+  <meta property="og:description"
+    content="Explora nuestra colección fotográfica en un collage interactivo con dirección de arte editorial.">
+  <meta property="og:type" content="website">
+
+  <!-- Google Fonts: Syne (Titulares) & Inter (Cuerpo) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Syne:wght@600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- Librería Three.js Global (Carga garantizada y compatible con todos los navegadores) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+  <!-- Hoja de Estilos Principal (Con parámetro anti-cache ?v=9 para actualización instantánea en tu navegador) -->
+  <link rel="stylesheet" href="css/styles.css?v=9">
+</head>
+
+<body>
+  <!-- Canvas de Fondo 3D (Cubo de Partículas, se activa desde GALLERY y continúa en la dedicatoria) -->
+  <canvas id="bg-3d" aria-hidden="true"></canvas>
+
+  <main>
+    <!-- Sección de Portada (Hero Editorial de Impacto) -->
+    <section id="hero" aria-labelledby="hero-title" class="hero-section">
+      <div class="hero-background-wrapper">
+        <img src="images/ea712036-a2a5-47bb-932c-d542881019bd.JPG" alt="Fotografía artística principal de portada"
+          fetchpriority="high" class="hero-image">
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="hero-content">
+        <h1 id="hero-title" class="title-massive">
+          TE QUIERO GUAPA, LA ÚNICA MUJER <span class="text-accent">QUE VALE LA PENA</span>.
+        </h1>
+
+        <p class="hero-description">
+          No quería ponerme sentimental ni nada, pero sabes que te tengo un cariño y un apego increíble
+          y te juro que me duele no poder estar cerca de usted, pero espero que al menos esto compense un poco las cosas
+        </p>
+
+        <div class="hero-actions">
+          <a href="#galeria-collage" class="btn-accent">VER FOTOS ↓</a>
+          <a href="#sobre-mi" class="btn-outline">VER MENSAJE</a>
+        </div>
+      </div>
+
+      <div class="scroll-indicator" aria-hidden="true">
+        <span>SCROLL PARA EXPLORAR</span>
+        <div class="line-animated"></div>
+      </div>
+    </section>
+
+    <!-- Sección del Collage Fotográfico (El Core del Proyecto) -->
+    <section id="galeria-collage" class="collage-section" aria-labelledby="collage-header">
+      <div class="section-container">
+
+        <div class="section-heading">
+          <div class="header-split">
+            <h2 id="collage-header" class="section-title">GALLERY</h2>
+            <p class="section-intro">
+              Sabes, estoy un poco resentido porque de todas las fotos que me pasaste no HAY NINGUNA CONMIGO CHCH, más
+              te vale que para al siguiente año tenga que hacer un proyecto igual pero solo con fotos mías sino nadaaaa.
+            </p>
+          </div>
+        </div>
+
+        <!-- Contenedor donde JavaScript inyecta automáticamente las fotografías -->
+        <div id="collage-container" class="collage-grid" role="region"
+          aria-label="Galería de collage fotográfico interactiva">
+          <!-- Generado automáticamente desde js/app.js -->
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Sección del Autor (Diseño Asimétrico / Filosofía con Cubo 3D de fondo DESPUÉS de Gallery) -->
+    <section id="sobre-mi" class="about-section" aria-labelledby="about-title">
+      <div class="section-container">
+        <div class="about-grid">
+
+          <!-- Columna Izquierda: Retrato del Autor intacto y limpio (sin recuadros ni etiquetas) -->
+          <div class="about-visual">
+            <div class="portrait-frame">
+              <img src="images/e65dce42-a7d5-4853-9b92-ebcd6f118a8a.JPG"
+                alt="Retrato oficial de Mareva y dirección fotográfica" loading="lazy" decoding="async"
+                class="portrait-img">
+            </div>
+          </div>
+
+          <!-- Columna Derecha: Manifiesto y Visión -->
+          <div class="about-text">
+            <h2 id="about-title" class="about-heading">
+              FELIZZZZ CUMPLEAÑOSSS <span class="text-accent">MAREVAAAA</span>.
+            </h2>
+
+            <blockquote class="quote-editorial">
+              "Si te soy sincero, de todas las personas que conozco, tu eres de las muy pocas que enserio extraño y
+              necesito en mi vida."
+            </blockquote>
+
+            <p class="text-lead">
+              Si no fueras lesbiana tlj que me amarro y no me suelto, no me arrepentiría de andar como bobo detrás de
+              usted, gracias por ser una mujer increíble en todo aspecto, y sabes que tienes mi apoyo y confianza en
+              todo lo que necesites, te conozco desde que tengo memoria y eso solo me hace tenerte mas cariño y apego,
+              que la pases super bien en tu pumpe y que logres todo lo que te propongas, tqm marevita ♥️ </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Lightbox Inmersivo (Dialog Modal de Alto Rendimiento) -->
+  <dialog id="lightbox-modal" class="lightbox" aria-label="Visor fotográfico en pantalla completa" aria-modal="true">
+    <div class="lightbox-container">
+
+      <!-- Barra Superior de Controles -->
+      <div class="lightbox-header">
+        <div class="lightbox-meta">
+          <span id="lightbox-counter" class="counter">01 // 10</span>
+        </div>
+        <button id="lightbox-close" class="btn-close" aria-label="Cerrar visor fotográfico (Teclado: Escape)">
+          [ X CERRAR ]
+        </button>
+      </div>
+
+      <!-- Área Central de Imagen y Flechas Físicas -->
+      <div class="lightbox-body">
+        <button id="lightbox-prev" class="nav-arrow prev"
+          aria-label="Ver fotografía anterior (Teclado: Flecha Izquierda)">
+          <span aria-hidden="true">←</span>
+        </button>
+
+        <div class="lightbox-img-wrapper">
+          <img id="lightbox-img" src="" alt="" class="lightbox-image">
+        </div>
+
+        <button id="lightbox-next" class="nav-arrow next"
+          aria-label="Ver fotografía siguiente (Teclado: Flecha Derecha)">
+          <span aria-hidden="true">→</span>
+        </button>
+      </div>
+
+      <!-- Pie del Lightbox con Categoría -->
+      <div class="lightbox-footer">
+        <span class="instructions">Usa las flechas ← → del teclado o desliza en tu pantalla para navegar</span>
+      </div>
+
+    </div>
+  </dialog>
+
+  <!-- Script Principal de Vanilla JS (Con parámetro anti-cache) -->
+  <script src="js/app.js?v=6" defer></script>
+  <!-- Motor Gráfico 3D (Cubo Interactivo con Three.js) -->
+  <script src="js/bg-3d.js?v=4" defer></script>
+</body>
+
+</html>
